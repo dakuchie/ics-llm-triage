@@ -1,0 +1,9 @@
+Ranking,EPSS-weighted test (%),Public-evidence test (%)
+CVSS,57.5,42.9
+SSVC,55.5,57.1
+EPSS,63.6,70.5
+Asset-aware CVSS,42.6,46.7
+Asset-aware EPSS,61.1,65.3
+Haiku pipeline,58.0,51.0
+Sonnet pipeline,59.7,51.0
+Best possible,76.8,100.0
