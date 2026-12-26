@@ -1,0 +1,191 @@
+{
+  "name": "Reference small drinking-water utility (about 10,000 people)",
+  "process_classes": {
+    "4": "Risk to public health: chemical overdosing or underdosing, loss of disinfection",
+    "3": "Loss of treatment or pressure: boil-water notice or service outage",
+    "2": "Degraded operation of one station, with manual fallback",
+    "1": "Loss of visibility or records, no process effect",
+    "0": "No process effect"
+  },
+  "reach_levels": {
+    "internet": 3,
+    "enterprise": 2,
+    "control": 1
+  },
+  "assets": [
+    {
+      "id": "A01",
+      "name": "Cellular remote-access router",
+      "level": "3.5",
+      "reach": "internet",
+      "role": "Remote access for the operator and integrator into the control network",
+      "functions": [
+        "all sites"
+      ],
+      "class": 3,
+      "match": "Sierra Wireless\\|Airlink"
+    },
+    {
+      "id": "A02",
+      "name": "Control-network switches and firewall",
+      "level": "2-3",
+      "reach": "enterprise",
+      "role": "Segmentation between enterprise and control networks; switching for plant PLCs and HMIs",
+      "functions": [
+        "treatment plant network"
+      ],
+      "class": 3,
+      "match": "Siemens\\|SCALANCE (X2\\d\\d|XB2|XC2|X3\\d\\d|S615)(?!.*(XCM|XRM|XR5|XCH|XRH))"
+    },
+    {
+      "id": "A03",
+      "name": "SCADA server",
+      "level": "3",
+      "reach": "enterprise",
+      "role": "Supervisory control of all sites; operators change setpoints for dosing, filtration and pumps",
+      "functions": [
+        "chemical dosing",
+        "filtration",
+        "distribution pumping",
+        "storage levels"
+      ],
+      "class": 4,
+      "match": "Inductive Automation\\|Ignition"
+    },
+    {
+      "id": "A04",
+      "name": "Process historian",
+      "level": "3",
+      "reach": "enterprise",
+      "role": "Stores process data for compliance reports",
+      "functions": [
+        "reporting"
+      ],
+      "class": 1,
+      "match": "AVEVA\\|(AVEVA )?Historian"
+    },
+    {
+      "id": "A05",
+      "name": "Engineering workstation: Rockwell software",
+      "level": "3",
+      "reach": "enterprise",
+      "role": "Programs the filtration and intake controllers; opens project files from the integrator",
+      "functions": [
+        "filtration",
+        "intake"
+      ],
+      "class": 3,
+      "match": "Rockwell Automation ?\\|(Studio 5000|Logix Designer|FactoryTalk (Linx|Services|Activation))"
+    },
+    {
+      "id": "A06",
+      "name": "Engineering workstation: Siemens software",
+      "level": "3",
+      "reach": "enterprise",
+      "role": "Programs the chemical dosing controllers and HMI",
+      "functions": [
+        "chemical dosing"
+      ],
+      "class": 4,
+      "match": "Siemens\\|(TIA Portal|SIMATIC STEP 7|SIMATIC WinCC (V1|Unified|Runtime Professional))"
+    },
+    {
+      "id": "A07",
+      "name": "Engineering workstation: Schneider software",
+      "level": "3",
+      "reach": "enterprise",
+      "role": "Programs the distribution pump controllers",
+      "functions": [
+        "distribution pumping"
+      ],
+      "class": 3,
+      "match": "Schneider Electric ?\\|EcoStruxure(™)? (Control|Machine) Expert"
+    },
+    {
+      "id": "A08",
+      "name": "Filtration HMI",
+      "level": "2",
+      "reach": "control",
+      "role": "Operator panel for filter backwash and turbidity",
+      "functions": [
+        "filtration"
+      ],
+      "class": 3,
+      "match": "Rockwell Automation ?\\|(PanelView|FactoryTalk View)"
+    },
+    {
+      "id": "A09",
+      "name": "Chemical building HMI",
+      "level": "2",
+      "reach": "control",
+      "role": "Operator station for chlorine and fluoride dosing",
+      "functions": [
+        "chemical dosing"
+      ],
+      "class": 4,
+      "match": "Siemens\\|SIMATIC (WinCC|HMI)"
+    },
+    {
+      "id": "A10",
+      "name": "Filtration and intake PLCs",
+      "level": "1",
+      "reach": "control",
+      "role": "Controls raw-water intake pumps and filter valves",
+      "functions": [
+        "filtration",
+        "intake"
+      ],
+      "class": 3,
+      "match": "Rockwell Automation ?\\|(Compact|Control|Guard)Logix"
+    },
+    {
+      "id": "A11",
+      "name": "Chemical dosing PLCs",
+      "level": "1",
+      "reach": "control",
+      "role": "Controls chlorine and fluoride metering pumps from flow and residual readings",
+      "functions": [
+        "chemical dosing"
+      ],
+      "class": 4,
+      "match": "Siemens\\|SIMATIC S7-1(200 CPU|500 CPU 151[0-7])(?!.*(MFP|ODK|TM ))"
+    },
+    {
+      "id": "A12",
+      "name": "Distribution pump PLCs",
+      "level": "1",
+      "reach": "control",
+      "role": "Controls high-service pumps and tank levels",
+      "functions": [
+        "distribution pumping",
+        "storage levels"
+      ],
+      "class": 3,
+      "match": "Schneider Electric ?\\|Modicon M(340|580|221|241|251)"
+    },
+    {
+      "id": "A13",
+      "name": "Booster station PLC and HMI",
+      "level": "1",
+      "reach": "internet",
+      "role": "Integrated PLC with screen at two remote booster stations, reached by cellular modem",
+      "functions": [
+        "booster pumping"
+      ],
+      "class": 2,
+      "match": "Unitronics\\|"
+    },
+    {
+      "id": "A14",
+      "name": "Well pump controllers",
+      "level": "1",
+      "reach": "control",
+      "role": "Runs three groundwater well pumps on tank level",
+      "functions": [
+        "source water"
+      ],
+      "class": 2,
+      "match": "AutomationDirect\\|(Productivity|CLICK)"
+    }
+  ]
+}
