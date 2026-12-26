@@ -1,0 +1,246 @@
+{
+ "description": "Reference drinking-water utility, about 10,000 people served. Consequence classes: 0 no process effect, 1 loss of visibility or minor delay, 2 degraded or manual operation, 3 loss of water supply or pressure, 4 risk to public health.",
+ "assets": [
+  {
+   "id": "A01",
+   "n": 1,
+   "role": "corporate file and domain server",
+   "function": "office IT",
+   "level": 4,
+   "class": 0,
+   "match": null
+  },
+  {
+   "id": "A02",
+   "n": 1,
+   "role": "cellular router giving remote access to pump stations",
+   "function": "remote access to all sites",
+   "level": 3.5,
+   "class": 3,
+   "match": [
+    "sierra wireless",
+    "airlink|aleos"
+   ]
+  },
+  {
+   "id": "A03",
+   "n": 1,
+   "role": "industrial firewall between office and control networks",
+   "function": "network separation",
+   "level": 3.5,
+   "class": 3,
+   "match": [
+    "moxa",
+    "edr-|oncell|tn-"
+   ]
+  },
+  {
+   "id": "A04",
+   "n": 4,
+   "role": "managed switches on the control network",
+   "function": "control network",
+   "level": 3,
+   "class": 2,
+   "match": [
+    "moxa",
+    "eds-|iks-|pt-|sds-|nport"
+   ]
+  },
+  {
+   "id": "A05",
+   "n": 2,
+   "role": "SCADA servers for the whole plant",
+   "function": "supervisory control of treatment and distribution",
+   "level": 3,
+   "class": 3,
+   "match": [
+    "rockwell",
+    "factorytalk view|factorytalk linx|factorytalk services|factorytalk activation"
+   ]
+  },
+  {
+   "id": "A06",
+   "n": 1,
+   "role": "process historian",
+   "function": "records and compliance reporting",
+   "level": 3,
+   "class": 1,
+   "match": [
+    "aveva|osisoft",
+    "historian|pi server|pi web|pi data|pi system|pi vision|pi connector"
+   ]
+  },
+  {
+   "id": "A07",
+   "n": 1,
+   "role": "engineering workstation used to program all controllers",
+   "function": "controller programming",
+   "level": 3,
+   "class": 4,
+   "match": [
+    "rockwell",
+    "studio 5000|rslogix|rslinx|connected components workbench|factorytalk assetcentre"
+   ]
+  },
+  {
+   "id": "A08",
+   "n": 4,
+   "role": "operator panels at the treatment plant",
+   "function": "operator control of treatment",
+   "level": 2,
+   "class": 3,
+   "match": [
+    "rockwell",
+    "panelview"
+   ]
+  },
+  {
+   "id": "A09",
+   "n": 2,
+   "role": "PLCs for chemical dosing and disinfection",
+   "function": "chlorine and fluoride dosing",
+   "level": 1,
+   "class": 4,
+   "match": [
+    "rockwell",
+    "controllogix|guardlogix|1756"
+   ]
+  },
+  {
+   "id": "A10",
+   "n": 4,
+   "role": "PLCs for filtration and intake pumping",
+   "function": "raw-water intake and filtration",
+   "level": 1,
+   "class": 3,
+   "match": [
+    "rockwell",
+    "compactlogix|1769|5069|flex i/o|point i/o|flexlogix"
+   ]
+  },
+  {
+   "id": "A11",
+   "n": 3,
+   "role": "small PLCs at booster stations",
+   "function": "booster pumping",
+   "level": 1,
+   "class": 2,
+   "match": [
+    "rockwell",
+    "micrologix|micro8|micro 8"
+   ]
+  },
+  {
+   "id": "A12",
+   "n": 4,
+   "role": "variable-speed drives on distribution pumps",
+   "function": "distribution pumping",
+   "level": 1,
+   "class": 3,
+   "match": [
+    "rockwell",
+    "powerflex"
+   ]
+  },
+  {
+   "id": "A13",
+   "n": 4,
+   "role": "PLCs at distribution pump stations",
+   "function": "distribution pumping and tank level",
+   "level": 1,
+   "class": 3,
+   "match": [
+    "schneider",
+    "modicon|m340|m580|m221|m241|m251"
+   ]
+  },
+  {
+   "id": "A14",
+   "n": 5,
+   "role": "remote terminal units at tanks and wells",
+   "function": "tank level and well control",
+   "level": 1,
+   "class": 3,
+   "match": [
+    "schneider",
+    "scadapack|remoteconnect"
+   ]
+  },
+  {
+   "id": "A15",
+   "n": 2,
+   "role": "combined PLC and operator panels at small well sites",
+   "function": "well pumping",
+   "level": 1,
+   "class": 2,
+   "match": [
+    "unitronics",
+    "vision|unistream|samba|visilogic|unilogic"
+   ]
+  },
+  {
+   "id": "A16",
+   "n": 2,
+   "role": "uninterruptible power supplies for control cabinets",
+   "function": "backup power",
+   "level": 2,
+   "class": 2,
+   "match": [
+    "schneider",
+    "ups|powerchute"
+   ]
+  },
+  {
+   "id": "A17",
+   "n": 1,
+   "role": "PLC on a packaged membrane filtration skid",
+   "function": "membrane filtration",
+   "level": 1,
+   "class": 3,
+   "match": [
+    "siemens",
+    "s7-1200"
+   ]
+  },
+  {
+   "id": "A18",
+   "n": 1,
+   "role": "workstation used to program the pump-station PLCs",
+   "function": "controller programming for distribution",
+   "level": 3,
+   "class": 3,
+   "match": [
+    "schneider",
+    "control expert|process expert|unity pro|machine expert"
+   ]
+  },
+  {
+   "id": "A19",
+   "n": 2,
+   "role": "protocol gateways linking older instruments to SCADA",
+   "function": "instrument data collection",
+   "level": 2,
+   "class": 2,
+   "match": [
+    "red lion",
+    "."
+   ]
+  }
+ ],
+ "reach": {
+  "3.5": 1.0,
+  "3": 0.6,
+  "2": 0.4,
+  "1": 0.4
+ },
+ "attack_vector": {
+  "N": 1.0,
+  "A": 0.6,
+  "L": 0.3,
+  "P": 0.1
+ },
+ "budget_per_quarter": 5,
+ "budget_sensitivity": [
+  10
+ ]
+}
