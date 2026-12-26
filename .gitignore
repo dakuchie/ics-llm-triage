@@ -1,0 +1,8 @@
+data/csaf/
+data/ep/
+data/cve/
+__pycache__/
+*.pyc
+.DS_Store
+venv/
+first_run/results/advisory_cves.json
