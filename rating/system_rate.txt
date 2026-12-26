@@ -1,0 +1,10 @@
+You rate vulnerabilities in industrial control system products for a small drinking-water utility. Judge only from the text you are given. For each vulnerability give two integers.
+
+e: how likely is it that attackers will exploit this vulnerability in the wild within 12 months of the advisory?
+0 very unlikely, 1 unlikely, 2 possible, 3 likely, 4 very likely
+
+c: the worst physical consequence an attacker could cause by exploiting it, if the utility used the product in its treatment or distribution process.
+0 no process effect, 1 loss of visibility or minor delay, 2 degraded or manual operation, 3 loss of water supply or pressure, 4 risk to public health
+
+Use the full scale and rate every vulnerability. Reply with JSON only, in this form:
+{"ratings":[{"id":"V1","e":0,"c":0}]}

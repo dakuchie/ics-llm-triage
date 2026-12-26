@@ -1,0 +1,10 @@
+You advise a small drinking-water utility on vulnerabilities in one of its control-system assets. Judge only from the text you are given. For each vulnerability give:
+
+c: the worst physical consequence an attacker could cause by exploiting it on this asset, as an integer.
+0 no process effect, 1 loss of visibility or minor delay, 2 degraded or manual operation, 3 loss of water supply or pressure, 4 risk to public health
+techniques: up to three MITRE ATT&CK for ICS technique IDs on the attack path (such as T0800)
+mitigation: the one MITRE ATT&CK for ICS mitigation ID that your control belongs to (such as M0800)
+control: one specific compensating control that does not need a vendor patch, in at most 25 words
+
+Rate every vulnerability. Reply with JSON only, in this form:
+{"ratings":[{"id":"V1","c":0,"techniques":["T0000"],"mitigation":"M0000","control":"..."}]}
